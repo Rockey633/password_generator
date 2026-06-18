@@ -1,0 +1,8 @@
+from django.urls import path,include
+from .import views
+
+urlpatterns = [
+  path('', views.index, name='index'),
+    path('generate/', views.render1, name='render1'),
+
+]
